@@ -1,0 +1,7 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "supabase-poppy",
+  "description": "Publish Personal Agent Protocol (Poppy 1.0) discovery, RFC 9728 OAuth metadata, and @supabase/ssr browser sessions for Supabase Auth.",
+  "excludeFolders": [".github", "dist", "node_modules", "scripts", "src", "tests"],
+  "excludeFiles": ["LICENSE", "package-lock.json", "tsconfig.json"]
+}
